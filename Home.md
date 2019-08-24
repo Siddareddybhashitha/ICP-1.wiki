@@ -1,4 +1,4 @@
-Welcome to the ICP-1 wiki!
+![](https://github.com/Siddareddybhashitha/ICP-1/blob/master/documentation/pic2.png)Welcome to the ICP-1 wiki!
 Today we have created repository and added two folders called source and documentation.
  We have created index html file and clone it.
 Then add screenshots to documentation.
